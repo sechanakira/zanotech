@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  /* Cool Colors Palette based on "Zano Technologies Wordmark" */
+  --primary: #008080; /* Teal */
+  --secondary: #2C3E50; /* Dark Blue/Grey */
+  --accent: #1ABC9C; /* Lighter Teal */
+  --background: #F0F4F8; /* Light Grey/Blueish background */
+  --foreground: #2C3E50; /* Dark Text */
+  --muted: #7F8C8D;
+  --card: #ffffff;
+  --card-foreground: #2C3E50;
+  --border: #BDC3C7;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a; /* Dark Slate */
+    --foreground: #ecf0f1;
+    --primary: #1ABC9C;
+    --secondary: #34495e;
+    --card: #1e293b;
+    --card-foreground: #ecf0f1;
+    --border: #334155;
+    --muted: #94a3b8;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  @apply antialiased transition-colors duration-300;
+}
