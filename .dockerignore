@@ -1,0 +1,9 @@
+node_modules
+.next
+build
+.git
+*.md
+.env*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
