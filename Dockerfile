@@ -3,6 +3,12 @@ FROM node:20-alpine AS builder
 
 WORKDIR /app
 
+# Public site origin — baked into the statically-generated pages, sitemap.xml,
+# robots.txt and Open Graph tags at build time. Override with:
+#   docker build --build-arg NEXT_PUBLIC_SITE_URL=https://example.com .
+ARG NEXT_PUBLIC_SITE_URL=https://zanotech.io
+ENV NEXT_PUBLIC_SITE_URL=${NEXT_PUBLIC_SITE_URL}
+
 COPY package.json package-lock.json ./
 RUN npm ci
 
