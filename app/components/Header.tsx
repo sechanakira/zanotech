@@ -15,7 +15,7 @@ export default function Header() {
             priority
           />
         </Link>
-        <nav className="flex gap-6">
+        <nav className="flex gap-6" aria-label="Primary">
           <Link href="/" className="text-foreground hover:text-primary transition-colors font-medium">
             Home
           </Link>

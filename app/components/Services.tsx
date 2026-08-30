@@ -28,13 +28,54 @@ export default function Services() {
 
     // Let's try to use consistent sized img tags.
 
+    const engagementModels = [
+        {
+            title: "Dedicated nearshore teams",
+            body: "A full cross-functional squad in South Africa or Zimbabwe, managed by you or by us, working your sprint cadence.",
+        },
+        {
+            title: "Staff augmentation",
+            body: "Drop senior Java, Golang, Python, C# or full-stack engineers straight into your existing UK or European team.",
+        },
+        {
+            title: "Project delivery",
+            body: "Fixed-scope builds and modernisation programmes delivered end to end from our Southern Africa delivery centres.",
+        },
+    ];
+
     return (
-        <section className="py-20 px-6 bg-white dark:bg-black">
+        <section
+            aria-labelledby="services-heading"
+            className="py-20 px-6 bg-white dark:bg-black"
+        >
             <div className="max-w-7xl mx-auto text-center">
-                <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">Our Expertise</h2>
+                <h2
+                    id="services-heading"
+                    className="text-3xl md:text-4xl font-bold mb-4 text-foreground"
+                >
+                    Nearshore engineering services &amp; tech stack
+                </h2>
                 <p className="text-lg text-gray-600 dark:text-gray-300 mb-12 max-w-2xl mx-auto">
-                    We specialize in robust backend systems and dynamic frontends. Our team of Full Stack Java and Golang developers delivers excellence.
+                    We build robust backend systems and modern frontends for clients across the UK,
+                    Ireland and Western Europe. Our teams of full-stack Java and Golang engineers in
+                    South Africa and Zimbabwe deliver production software your in-house team can rely on.
                 </p>
+
+                <div className="grid gap-6 md:grid-cols-3 mb-16 text-left">
+                    {engagementModels.map((model) => (
+                        <div
+                            key={model.title}
+                            className="p-6 bg-gray-50 dark:bg-slate-800 rounded-xl border border-gray-100 dark:border-gray-700"
+                        >
+                            <h3 className="text-lg font-bold text-foreground mb-2">{model.title}</h3>
+                            <p className="text-gray-600 dark:text-gray-300 text-base">{model.body}</p>
+                        </div>
+                    ))}
+                </div>
+
+                <h3 className="text-xl font-semibold mb-8 text-foreground">
+                    Technologies our Southern African developers work with
+                </h3>
 
                 <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-6">
                     {techs.map((tech) => (
