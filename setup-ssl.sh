@@ -9,21 +9,55 @@ NGINX_CONTAINER_NAME="zanotech-nginx"
 
 echo "=== SSL Setup for $DOMAIN ==="
 
-# Step 1: Install certbot if not already installed
-echo "[1/6] Installing certbot..."
-apt update -qq && apt install -y certbot nginx
+WEBROOT="/var/www/certbot"
+
+# The port 80 server block. Serving ACME challenges from a webroot lets certbot
+# issue and renew certificates while nginx keeps running (--standalone needs
+# port 80 for itself, so renewals fail once nginx is up).
+HTTP_SERVER_BLOCK='# Redirect HTTP to HTTPS
+server {
+    listen 80;
+    server_name zanotech.io www.zanotech.io;
+
+    # Let'"'"'s Encrypt HTTP-01 challenges (certbot --webroot)
+    location /.well-known/acme-challenge/ {
+        root /var/www/certbot;
+    }
+
+    location / {
+        return 301 https://$host$request_uri;
+    }
+}'
+
+# Step 1: Install nginx and certbot (snap only; the apt certbot is outdated and
+# running both means two competing renewal timers)
+echo "[1/6] Installing nginx and certbot..."
+apt update -qq && apt install -y nginx snapd
+apt remove -y certbot python3-certbot 2>/dev/null || true
+snap install --classic certbot
+ln -sf /snap/bin/certbot /usr/bin/certbot
 
 # Step 2: Stop any existing containers
 echo "[2/6] Stopping any running containers..."
 docker stop "$CONTAINER_NAME" 2>/dev/null || true
 docker rm "$CONTAINER_NAME" 2>/dev/null || true
-systemctl stop nginx 2>/dev/null || true
 
 # Step 3: Obtain Let's Encrypt certificate
 echo "[3/6] Obtaining SSL certificate for $DOMAIN..."
-certbot certonly --standalone \
+mkdir -p "$WEBROOT"
+if [ ! -f "/etc/letsencrypt/live/$DOMAIN/fullchain.pem" ]; then
+  # No certificate yet, so the HTTPS block can't load: serve HTTP only for now
+  echo "$HTTP_SERVER_BLOCK" > /etc/nginx/sites-available/zanotech
+  ln -sf /etc/nginx/sites-available/zanotech /etc/nginx/sites-enabled/zanotech
+  rm -f /etc/nginx/sites-enabled/default
+  nginx -t && systemctl restart nginx
+fi
+
+certbot certonly --webroot -w "$WEBROOT" \
+  --cert-name "$DOMAIN" \
   --non-interactive \
   --agree-tos \
+  --keep-until-expiring \
   --email "$EMAIL" \
   -d "$DOMAIN" \
   -d "www.$DOMAIN"
@@ -57,13 +91,8 @@ docker run -d \
 
 # Step 6: Set up nginx as reverse proxy with SSL
 echo "[6/6] Configuring nginx reverse proxy..."
-cat > /etc/nginx/sites-available/zanotech << 'NGINX_CONF'
-# Redirect HTTP to HTTPS
-server {
-    listen 80;
-    server_name zanotech.io www.zanotech.io;
-    return 301 https://$host$request_uri;
-}
+echo "$HTTP_SERVER_BLOCK" > /etc/nginx/sites-available/zanotech
+cat >> /etc/nginx/sites-available/zanotech << 'NGINX_CONF'
 
 # HTTPS server - reverse proxy to Next.js
 server {
@@ -106,16 +135,20 @@ rm -f /etc/nginx/sites-enabled/default
 
 nginx -t && systemctl restart nginx
 
-# Set up auto-renewal cron job
+# Auto-renewal is handled by the certbot snap's systemd timer; reload nginx
+# whenever a renewed certificate is deployed so it serves the new one
 echo "Setting up certificate auto-renewal..."
-CRON_JOB="0 3 * * * certbot renew --pre-hook 'systemctl stop nginx' --post-hook 'systemctl start nginx' --quiet"
-(crontab -l 2>/dev/null | grep -v "certbot renew" ; echo "$CRON_JOB") | crontab -
+crontab -l 2>/dev/null | grep -v "certbot renew" | crontab - || true
+mkdir -p /etc/letsencrypt/renewal-hooks/deploy
+printf '#!/bin/sh\nsystemctl reload nginx\n' > /etc/letsencrypt/renewal-hooks/deploy/reload-nginx.sh
+chmod 755 /etc/letsencrypt/renewal-hooks/deploy/reload-nginx.sh
+certbot renew --dry-run --cert-name "$DOMAIN"
 
 echo ""
 echo "=== Setup Complete ==="
 echo "  - Site: https://$DOMAIN"
 echo "  - Next.js running on port 3000"
 echo "  - Nginx reverse proxy with SSL on ports 80/443"
-echo "  - Certificate auto-renews daily at 3 AM"
+echo "  - Certificate auto-renews via the snap.certbot.renew timer"
 echo ""
 echo "To check logs: docker logs $CONTAINER_NAME"
