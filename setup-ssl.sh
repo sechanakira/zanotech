@@ -25,7 +25,7 @@ server {
     }
 
     location / {
-        return 301 https://$host$request_uri;
+        return 301 https://zanotech.io$request_uri;
     }
 }'
 
@@ -94,10 +94,21 @@ echo "[6/6] Configuring nginx reverse proxy..."
 echo "$HTTP_SERVER_BLOCK" > /etc/nginx/sites-available/zanotech
 cat >> /etc/nginx/sites-available/zanotech << 'NGINX_CONF'
 
+# Redirect www to the canonical bare domain (one URL per page for search engines)
+server {
+    listen 443 ssl;
+    server_name www.zanotech.io;
+
+    ssl_certificate /etc/letsencrypt/live/zanotech.io/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/zanotech.io/privkey.pem;
+
+    return 301 https://zanotech.io$request_uri;
+}
+
 # HTTPS server - reverse proxy to Next.js
 server {
     listen 443 ssl;
-    server_name zanotech.io www.zanotech.io;
+    server_name zanotech.io;
 
     ssl_certificate /etc/letsencrypt/live/zanotech.io/fullchain.pem;
     ssl_certificate_key /etc/letsencrypt/live/zanotech.io/privkey.pem;
