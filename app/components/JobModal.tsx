@@ -99,7 +99,7 @@ export default function JobModal({ isOpen, onClose, job }: JobModalProps) {
 
                     <div className="pt-4 border-t border-gray-200 dark:border-gray-700">
                         <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
-                            Interested in this position? Fill out the application form on this page or email us directly.
+                            Interested in this position? Fill in the application form on this page or email us directly.
                         </p>
                         <button
                             onClick={onClose}

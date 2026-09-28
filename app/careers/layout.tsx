@@ -4,7 +4,7 @@ import { absoluteUrl, pageMetadata, SITE_NAME, SITE_URL } from "../lib/seo";
 import { JOBS } from "./jobs";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Careers — Remote Developer Jobs in South Africa & Southern Africa",
+  title: "Careers: Remote Developer Jobs in South Africa and Zimbabwe",
   description:
     "Remote software engineering jobs at Zano Technologies for developers in South Africa, Zimbabwe and Southern Africa. Work with UK, Irish and Western European clients in your own time zone. Java, Golang, Python and frontend roles.",
   path: "/careers",

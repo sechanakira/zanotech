@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { SITE_NAME } from "./lib/seo";
 
 export const alt =
-  "Zano Technologies — nearshore software teams in South Africa & Southern Africa for the UK, Ireland and Western Europe";
+  "Zano Technologies: nearshore software teams in South Africa and Zimbabwe for the UK, Ireland and Western Europe";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

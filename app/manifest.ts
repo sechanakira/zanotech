@@ -3,7 +3,7 @@ import { SITE_NAME, SITE_TAGLINE } from "./lib/seo";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${SITE_NAME} — Nearshore Software Development`,
+    name: `${SITE_NAME} | Nearshore Software Development`,
     short_name: SITE_NAME,
     description: SITE_TAGLINE,
     start_url: "/",

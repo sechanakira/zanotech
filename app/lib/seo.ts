@@ -14,13 +14,13 @@ export const SITE_URL = (
 export const SITE_NAME = "Zano Technologies";
 
 export const SITE_DESCRIPTION =
-  "Zano Technologies is a UK-headquartered nearshoring partner that builds dedicated software teams in South Africa and English-speaking Southern Africa (including Zimbabwe) for businesses in the UK, Ireland and Western Europe. Same working day, GMT+2 time-zone overlap, senior Java, Golang, Python and full-stack engineers.";
+  "Zano Technologies is a UK-headquartered nearshoring company that builds dedicated software teams in South Africa and Zimbabwe for businesses in the UK, Ireland and Western Europe. Our developers work GMT+2, so they are online during your working day. Senior Java, Golang, Python and full-stack engineers.";
 
 /** Short description for social cards where space is tight. */
 export const SITE_TAGLINE =
-  "Nearshore software teams in South Africa & Southern Africa for UK, Irish and Western European businesses. Same time zone. Senior English-speaking engineers.";
+  "Nearshore software teams in South Africa and Zimbabwe for UK, Irish and Western European businesses. Senior English-speaking engineers who work your hours.";
 
-/** Primary target markets — used for hreflang-style locale hints and copy. */
+/** Primary target markets, used for hreflang-style locale hints and copy. */
 export const TARGET_LOCALES = [
   "en_GB",
   "en_IE",

@@ -10,33 +10,33 @@ export default function About() {
                         id="about-heading"
                         className="text-3xl md:text-4xl font-bold mb-6 text-foreground"
                     >
-                        Why nearshore to South Africa and Southern Africa?
+                        Why nearshore to Southern Africa?
                     </h2>
                     <div className="space-y-6 text-lg text-gray-600 dark:text-gray-300">
                         <p>
                             Zano Technologies is a technology consultancy headquartered in the
                             United Kingdom. We connect businesses in the UK, Ireland and Western
-                            Europe with world-class engineering talent across English-speaking
+                            Europe with experienced software engineers in English-speaking
                             Southern Africa.
                         </p>
                         <p>
                             Our delivery centres in <strong>South Africa</strong> and{" "}
                             <strong>Zimbabwe</strong> give you senior, English-speaking developers
                             who work in a time zone (GMT+2 / SAST) that overlaps the full working
-                            day in London, Dublin, Amsterdam, Berlin and Paris — so this is true
-                            nearshoring, not offshore.
+                            day in London, Dublin, Amsterdam, Berlin and Paris. Your team is online
+                            when you are.
                         </p>
                         <ul className="list-disc pl-5 space-y-2 mt-4">
                             <li>
-                                <strong>Same working day:</strong> 8+ hours of live overlap with UK,
-                                Irish and Western European teams — no overnight handoffs.
+                                <strong>Same working day:</strong> 7 to 9 hours of overlap with UK,
+                                Irish and Western European teams. Nobody waits overnight for a reply.
                             </li>
                             <li>
                                 <strong>Fluent English &amp; cultural fit:</strong> Commonwealth
                                 business culture and English as a first working language.
                             </li>
                             <li>
-                                <strong>Cost effective:</strong> Senior engineers at 40–60% of UK and
+                                <strong>Cost effective:</strong> Senior engineers at 40 to 60% of UK and
                                 Eurozone day rates.
                             </li>
                             <li>
@@ -55,7 +55,7 @@ export default function About() {
                     <div className="text-center p-8">
                         <p className="text-2xl font-bold mb-2">UK &amp; Europe &harr; Southern Africa</p>
                         <p className="opacity-90">
-                            One time zone. One working day. Bridging the distance with code.
+                            GMT+2: two hours ahead of London in winter, one hour in summer.
                         </p>
                     </div>
                 </div>

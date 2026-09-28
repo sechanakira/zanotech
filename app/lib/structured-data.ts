@@ -29,7 +29,7 @@ export function organizationJsonLd() {
         description: SITE_DESCRIPTION,
         email: CONTACT_EMAIL,
         slogan:
-          "Nearshore software development in South Africa and Southern Africa for the UK, Ireland and Western Europe.",
+          "Nearshore software development in South Africa and Zimbabwe for the UK, Ireland and Western Europe.",
         knowsLanguage: ["en-GB", "en"],
         address: {
           "@type": "PostalAddress",
@@ -133,6 +133,6 @@ export function serviceJsonLd() {
       ],
     },
     description:
-      "Dedicated, English-speaking nearshore engineering teams based in South Africa and Southern Africa, working the same business hours as clients in the UK, Ireland and Western Europe (GMT+2).",
+      "Dedicated, English-speaking nearshore engineering teams in South Africa and Zimbabwe, working the same business hours as clients in the UK, Ireland and Western Europe (GMT+2).",
   };
 }

@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Zano Technologies | Nearshore Software Teams in South Africa & Southern Africa",
+      "Zano Technologies | Nearshore Software Teams in South Africa and Zimbabwe",
     description: SITE_TAGLINE,
     type: "website",
     locale: "en_GB",

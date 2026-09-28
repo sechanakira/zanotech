@@ -2,7 +2,7 @@ const LOCATIONS = [
   {
     country: "South Africa",
     detail:
-      "Delivery hubs in Cape Town, Johannesburg, Pretoria and Durban — the largest software talent market in Southern Africa.",
+      "Developers in Cape Town, Johannesburg, Pretoria and Durban, the largest pool of software talent in the region.",
   },
   {
     country: "Zimbabwe",

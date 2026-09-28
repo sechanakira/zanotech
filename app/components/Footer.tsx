@@ -5,8 +5,8 @@ export default function Footer() {
                 <div className="text-center md:text-left">
                     <p className="text-xl font-bold mb-2 text-accent">Zano Technologies</p>
                     <p className="text-sm text-gray-300">
-                        Nearshore software development for the UK, Ireland &amp; Western Europe —
-                        delivered from South Africa &amp; Southern Africa.
+                        Nearshore software development for the UK, Ireland and Western Europe,
+                        delivered from South Africa and Zimbabwe.
                     </p>
                 </div>
 

@@ -19,9 +19,9 @@ export default function Hero() {
                 </h1>
                 <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto mb-10 leading-relaxed">
                     <strong className="text-foreground">Zano Technologies</strong> builds dedicated,
-                    English-speaking engineering teams across South Africa and Southern Africa —
-                    including Zimbabwe — that work your business hours in a GMT+2 time zone.
-                    Nearshore quality and cost savings, without the offshore friction.
+                    English-speaking engineering teams in South Africa and Zimbabwe who work
+                    during your business hours (GMT+2). Lower costs than hiring in the UK, and
+                    no waiting overnight for answers.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <a

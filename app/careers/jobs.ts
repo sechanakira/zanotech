@@ -15,15 +15,15 @@ export const JOBS: Job[] = [
     type: "Full-time",
     location: "Remote (South Africa)",
     description:
-      "We are looking for an experienced Java developer with Spring Boot and React expertise to lead complex projects. You'll architect scalable microservices, mentor junior developers, and work directly with UK-based clients to deliver high-quality solutions.",
+      "We are looking for an experienced Java developer with Spring Boot and React expertise to lead complex projects. You'll design microservices, mentor junior developers and work directly with UK-based clients.",
     responsibilities: [
       "Design and develop enterprise-grade microservices using Spring Boot and Java 17+",
       "Build responsive frontend applications using React and TypeScript",
       "Lead technical architecture decisions and code reviews",
       "Mentor junior and intermediate developers on best practices",
-      "Collaborate with UK-based product teams in real-time during GMT business hours",
+      "Work with UK-based product teams in real time during UK business hours",
       "Implement CI/CD pipelines and ensure high test coverage",
-      "Optimize application performance and troubleshoot production issues",
+      "Improve application performance and troubleshoot production issues",
     ],
     qualifications: [
       "5+ years of professional Java development experience",
@@ -58,15 +58,15 @@ export const JOBS: Job[] = [
     type: "Full-time",
     location: "Remote (South Africa)",
     description:
-      "Join our backend team building high-performance microservices. Experience with Go and cloud technologies required. You'll work on cutting-edge distributed systems that power our clients' mission-critical applications.",
+      "Join our backend team building high-performance microservices. Experience with Go and cloud technologies is required. You'll work on the distributed systems behind our clients' core applications.",
     responsibilities: [
       "Develop high-performance backend services using Go",
       "Build and maintain RESTful and gRPC APIs",
       "Implement efficient data processing pipelines",
       "Write comprehensive unit and integration tests",
       "Participate in on-call rotation for production support",
-      "Collaborate with DevOps on containerization and orchestration",
-      "Optimize code for performance, scalability, and reliability",
+      "Work with DevOps on containerisation and orchestration",
+      "Optimise code for performance, scalability and reliability",
     ],
     qualifications: [
       "3+ years of software development experience with at least 1 year in Go",
@@ -89,7 +89,7 @@ export const JOBS: Job[] = [
     benefits: [
       "Competitive salary with performance bonuses",
       "100% remote work flexibility",
-      "Work with cutting-edge Go technologies and cloud-native tools",
+      "Work with current Go and cloud-native tooling",
       "Learning and development opportunities",
       "Home office setup allowance",
       "High-spec development machine of your choice",
@@ -102,13 +102,13 @@ export const JOBS: Job[] = [
     type: "Contract",
     location: "Remote (South Africa)",
     description:
-      "Create stunning user interfaces for our international clients using modern frontend frameworks. We're looking for a creative developer who can transform designs into pixel-perfect, performant web applications.",
+      "Build user interfaces for our international clients in Angular or React. We're looking for a developer who can turn designs into fast, accurate web applications.",
     responsibilities: [
       "Build responsive, accessible web applications using Angular or React",
       "Collaborate with UX/UI designers to implement modern, intuitive interfaces",
       "Write clean, maintainable, and well-documented code",
       "Implement state management solutions (NgRx, Redux, or similar)",
-      "Optimize applications for maximum speed and scalability",
+      "Optimise applications for speed and scalability",
       "Ensure cross-browser compatibility and responsive design",
       "Participate in code reviews and contribute to frontend best practices",
       "Integrate with backend APIs and handle asynchronous data flows",
@@ -127,7 +127,7 @@ export const JOBS: Job[] = [
       "Experience with both Angular and React",
       "Knowledge of Next.js, Nuxt.js, or other meta-frameworks",
       "Familiarity with testing frameworks (Jest, Cypress, Playwright)",
-      "Understanding of web performance optimization techniques",
+      "Understanding of web performance optimisation techniques",
       "Experience with design tools (Figma, Sketch, Adobe XD)",
       "Knowledge of accessibility standards (WCAG)",
       "Animation and micro-interaction implementation skills",
@@ -139,7 +139,7 @@ export const JOBS: Job[] = [
       "Potential for contract-to-permanent conversion",
       "Remote-first culture",
       "Access to premium design and development tools",
-      "Collaborative and supportive team environment",
+      "Supportive team environment",
     ],
   },
 ];

@@ -26,11 +26,11 @@ export default function Careers() {
         <div className="flex flex-col min-h-screen">
             <div className="bg-secondary py-16 px-6 text-center text-white">
                 <h1 className="text-4xl md:text-5xl font-bold mb-4">
-                    Careers at Zano Technologies — remote developer jobs in South Africa &amp; Southern Africa
+                    Remote developer jobs in South Africa and Zimbabwe
                 </h1>
                 <p className="text-xl max-w-2xl mx-auto text-gray-300">
                     Join a UK-headquartered nearshoring company and build software for clients across
-                    the UK, Ireland and Western Europe — remotely, in your own time zone.
+                    the UK, Ireland and Western Europe, working remotely in your own time zone.
                 </p>
             </div>
 
@@ -52,7 +52,7 @@ export default function Careers() {
                     <div className="mt-8 p-6 bg-blue-50 dark:bg-slate-900 rounded-lg border border-blue-100 dark:border-slate-700">
                         <h3 className="font-semibold text-lg mb-2 text-foreground">Don&apos;t see a perfect fit?</h3>
                         <p className="text-gray-600 dark:text-gray-300 mb-4">
-                            We are always hiring great talent. Send us your CV and we&apos;ll keep you in mind for future roles.
+                            We&apos;re always keen to hear from good developers. Send us your CV and we&apos;ll keep you in mind for future roles.
                         </p>
                         <p className="font-medium text-primary">
                             Email us at <a href="mailto:careers@zanotech.io" className="underline hover:text-accent">careers@zanotech.io</a>

@@ -126,13 +126,13 @@ export default function ApplicationForm({ roles = DEFAULT_ROLES }: ApplicationFo
         // Check if form was submitted too quickly (less than 3 seconds)
         const timeSinceLoad = Date.now() - formLoadTime;
         if (timeSinceLoad < 3000) {
-            setErrorMessage('Please take your time to fill out the form properly.');
+            setErrorMessage('Please take your time to fill in the form properly.');
             return false;
         }
 
         // Check if user has interacted with the form
         if (!hasInteracted) {
-            setErrorMessage('Please fill out the form before submitting.');
+            setErrorMessage('Please fill in the form before submitting.');
             return false;
         }
 
@@ -335,7 +335,7 @@ export default function ApplicationForm({ roles = DEFAULT_ROLES }: ApplicationFo
                 <textarea
                     id="coverLetter"
                     rows={5}
-                    placeholder="Tell us why you're a great fit for this role..."
+                    placeholder="Tell us why you'd be a good fit for this role"
                     value={formData.coverLetter}
                     className="w-full px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent text-foreground focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all resize-y"
                     onChange={(e) => {

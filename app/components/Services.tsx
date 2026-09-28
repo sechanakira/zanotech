@@ -8,9 +8,9 @@ export default function Services() {
         { name: "C#", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" },
         { name: "PHP", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" },
         { name: "Spring Boot", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" },
-        { name: "Micronaut", icon: "https://github.com/micronaut-projects.png" }, // Official GitHub avatar as reliable source
+        { name: "Micronaut", icon: "https://github.com/micronaut-projects.png" },
         { name: "Quarkus", icon: "https://design.jboss.org/quarkus/logo/final/SVG/quarkus_icon_rgb_default.svg" },
-        { name: "Angular", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" }, // Using standard Angular
+        { name: "Angular", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" },
         { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
         { name: "Docker", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
         { name: "Kubernetes", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" },
@@ -20,13 +20,6 @@ export default function Services() {
         { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
         { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
     ];
-
-    // Note: Using Devicon or official URLs for better quality than simple monochrome icons sometimes. 
-    // Let's settle on a cohesive style. Simple Icons is great for monochrome but "actual logos" usually implies color.
-    // Devicon offers colored SVGs.
-    // Micronaut might need a specific URL. 
-
-    // Let's try to use consistent sized img tags.
 
     const engagementModels = [
         {
@@ -56,9 +49,9 @@ export default function Services() {
                     Nearshore engineering services &amp; tech stack
                 </h2>
                 <p className="text-lg text-gray-600 dark:text-gray-300 mb-12 max-w-2xl mx-auto">
-                    We build robust backend systems and modern frontends for clients across the UK,
-                    Ireland and Western Europe. Our teams of full-stack Java and Golang engineers in
-                    South Africa and Zimbabwe deliver production software your in-house team can rely on.
+                    We build backend systems and web frontends for clients across the UK, Ireland and
+                    Western Europe. Our full-stack Java and Golang engineers in South Africa and
+                    Zimbabwe write production code that your in-house team can pick up and maintain.
                 </p>
 
                 <div className="grid gap-6 md:grid-cols-3 mb-16 text-left">

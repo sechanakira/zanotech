@@ -2,13 +2,13 @@ export const FAQ_ITEMS = [
   {
     question: "What is nearshoring to South Africa?",
     answer:
-      "Nearshoring to South Africa means delegating software development to engineering teams based in South Africa while keeping close time-zone, language and cultural alignment with your business. South Africa runs on GMT+2 (SAST), which overlaps the entire working day in the UK, Ireland and Western Europe, so it delivers the collaboration of nearshoring at offshore rates.",
+      "It means handing software development to an engineering team in South Africa that shares your working hours, language and business culture. South Africa runs on GMT+2 (SAST), which covers the whole working day in the UK, Ireland and Western Europe, so you can work together in real time while paying closer to offshore rates.",
   },
   {
     question:
       "Why choose Southern Africa instead of Eastern Europe or Asia for nearshore development?",
     answer:
-      "South Africa and Zimbabwe offer a 1–2 hour time difference from the UK and Ireland and near-perfect overlap with Central European Time, English as the primary business language, a Commonwealth-aligned business culture, and data-protection law (POPIA) that maps closely to UK GDPR and EU GDPR. Day rates are typically 40–60% lower than in the UK and Eurozone.",
+      "South Africa and Zimbabwe are only one to two hours ahead of the UK and Ireland, with almost complete overlap with Central European Time, English as the primary business language, a Commonwealth-aligned business culture, and data-protection law (POPIA) that maps closely to UK GDPR and EU GDPR. Day rates are typically 40 to 60% lower than in the UK and Eurozone.",
   },
   {
     question: "Which countries does Zano Technologies serve?",
@@ -18,7 +18,7 @@ export const FAQ_ITEMS = [
   {
     question: "What time zone do your developers work in?",
     answer:
-      "Our engineers in South Africa and Zimbabwe work in GMT+2 (South Africa Standard Time). That gives 7–9 hours of live overlap with UK and Irish teams and a full working-day overlap with Central European Time, with no overnight handoffs.",
+      "Our engineers in South Africa and Zimbabwe work in GMT+2 (South Africa Standard Time). That gives 7 to 9 hours of overlap with UK and Irish teams and a full working-day overlap with Central European Time, with no overnight handoffs.",
   },
   {
     question: "Do your developers speak English?",
@@ -38,7 +38,7 @@ export const FAQ_ITEMS = [
   {
     question: "How quickly can you set up a nearshore team?",
     answer:
-      "For staff augmentation we can usually place vetted senior engineers within 2–4 weeks. A full dedicated cross-functional team typically takes 4–8 weeks to assemble depending on the stack and seniority mix.",
+      "For staff augmentation we can usually place vetted senior engineers within 2 to 4 weeks. A full dedicated cross-functional team typically takes 4 to 8 weeks to assemble depending on the stack and seniority mix.",
   },
 ];
 
